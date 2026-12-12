@@ -1,7 +1,7 @@
 # Saiphirun Tammapad
 # Oonging.github.io
 
-<img src="picture.jpg" alt="Saiphirun Tammapad" width="200">
+<img src="picture .jpg" alt="Saiphirun Tammapad" width="200">
 
 This is my personal web page
 

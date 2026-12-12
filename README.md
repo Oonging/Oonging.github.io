@@ -1,5 +1,8 @@
 # Saiphirun Tammapad
 # Oonging.github.io
+
+<img src="picture.jpg" alt="Saiphirun Tammapad" width="200">
+
 This is my personal web page
 
 # Education
@@ -28,7 +31,7 @@ This is my personal web page
 
 # Languages
 * Thai (native)
-* English (Fluent)
+* English (conversational)
 
 # Contact
 * Email: [oongingtammapad@gmail.com](mailto:oongingtammapad@gmail.com)

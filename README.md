@@ -28,7 +28,7 @@ This is my personal web page
 
 # Languages
 * Thai (native)
-* English (conversational)
+* English (Fluent)
 
 # Contact
 * Email: [oongingtammapad@gmail.com](mailto:oongingtammapad@gmail.com)
